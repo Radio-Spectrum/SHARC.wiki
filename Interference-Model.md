@@ -1,7 +1,3 @@
-# Interference into the UE
-
-When analyzing UE (User Equipment) as a victim in adjacent channel scenarios, or even in certain co-channel scenarios, it is crucial to account for variations in received interference power among different UEs.
-
 ## Introduction
 
 The ITU-R M.2101-0 specifies that the ACIR (Adjacent Channel Interference Ratio) should be calculated based on per UE allocated RB (Resource Blocks).​
@@ -20,23 +16,26 @@ The following model is used to compute the total interference power into the IMT
 
 <img width="994" alt="image" src="https://github.com/user-attachments/assets/1209c226-57ef-447d-88db-5325c2b1eb1a" />
 
+## Interference into the UE
+
+When analyzing UE (User Equipment) as a victim in adjacent channel scenarios, or even in certain co-channel scenarios, it is crucial to account for variations in received interference power among different UEs.
 
 Following are examples depicting how the interference is computed in the simulator where the IMT-DL (UE) is the interfered-with system.
 
-### 1. No band overlap between the IMT-DL and System bands.
+### No band overlap between the IMT-DL and System bands.
 
 <img width="580" alt="image" src="https://github.com/user-attachments/assets/d9720b74-2a4c-482d-8a9a-7552c412af73" />
 
 Here the interferer emission-mask is used to calculate the amount of power into the UEs 1, 2, and 3.
 
-### 2. Partial channel overlap
+### Partial channel overlap
 <img width="576" alt="image" src="https://github.com/user-attachments/assets/df583c34-b309-4556-b8ca-709cf924c44e" />
 
 When there is partial channel overlap, the amount of interference power for each UE in the overlap region is calculated as a weight factor between the overlapped band and the UE RBs band. 
 In the following example, UE1 receives part of the in-band power from the interferer system. Whereas UEs 1 and 2 receives interference from the OOB emissions.
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/da87d0b7-4e81-4310-a769-3ff30a5f3d52" />
 
-### 3. Co-channel interference: System Bandwidth < IMT Bandwidth
+### Co-channel interference: System Bandwidth < IMT Bandwidth
 
 This example is similar to the partial channel overlap. The amount of interference power for each UE in the overlap region is calculated as a weight factor between the overlapped band and the UE RBs band. UE1 weight factor is equal to 1, and UE2 weight factor is 0.5. UE3 is in the OOB emission domain.
 
