@@ -1,6 +1,6 @@
 ## Introduction
 
-The ITU-R M.2101-0 specifies that the ACIR (Adjacent Channel Interference Ratio) should be calculated based on per UE allocated RB (Resource Blocks).​
+The ITU-R [M.2101](https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2101-0-201702-I!!PDF-E.pdf) specifies that the ACIR (Adjacent Channel Interference Ratio) should be calculated based on per UE allocated RB (Resource Blocks).​
 
 ​
 Adjacent Channel Leakage Ratio (ACLR) and Adjacent Channel Selectivity (ACS) are critical performance metrics. However, both ACLR and ACS values are typically specified as single figures in standards, with no clear method for compensation.
